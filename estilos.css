@@ -1,0 +1,161 @@
+body { /*abre chave para estilizar body*/
+    font-family: Arial, Helvetica, sans-serif; /*fonte do corpo*/
+    background-color: rgb(250, 245, 239); /*cor de fundo do corpo*/
+    padding: 0; /*sem espaçamento interno dos elementos e a borda*/
+    margin: 0 /*sem espaçamento externo dos elementos e a borda*/
+} /*Fecha chave de body*/
+
+.content { /*abre chave para estilizar content*/
+    margin-left: 300px; /*espaçamento externo dos elementos para esquerda*/
+    padding: 20px; /*espaçamento interno dos elementos em 20 de distância*/
+} /*Fecha chave de content*/
+
+.sidebar { /*abre chave para estilizar barra lateral*/
+    height: 100%; /*Altura do conteúdo do elemento*/
+    width: 200px; /*Largura da área do conteúdo do elemento*/
+    position: fixed; /*Posição fixa*/
+    top: 0; /*sem alteração na posição do elemento*/
+    left: 0; /*sem alterção na posição do elemento para a esquerda*/
+    background-color: rgb(15, 15, 58); /*cor de fundo da barra lateral*/
+    padding: 20px; /*espaçamento interno do conteúdo na barra lateral*/
+} /*Fecha chave da barra lateral*/
+
+.sidebar ul { /*abre chave para estilizar barra lateral ul*/
+    list-style-type: none; /*remove a marcação de lista*/
+    padding: 0; /*sem espaçamento interno dos elementos e borda*/
+    margin: 0; /*sem espaçamento externo dos elementos e a borda*/
+} /*Fecha chave da barra lateral ul*/
+
+.sidebar li { /*abre chave para estilizar barra lateral li*/
+    text-align: center; /*conteúdo clicável centralizado*/
+    margin-bottom: 30px; /*espaço na parte inferior de um elemento*/
+} /*Fecha chave da barra lateral li*/
+
+.sidebar a { /*abre chave para estilizar barra lateral a*/
+    padding: 15px 15px; /*espaçamento interno 15 por 15*/
+    text-decoration: none; /*sem decoração de texto(negrito, itálico)*/
+    font-size: 18px; /*tamanho da fonte*/
+    color: rgb(241, 232, 103); /*cor da fonte*/
+    display: block; /*elemento renderizado como um bloco*/
+} /*Fecha chave da barra lateral a*/
+
+.sidebar a:hover { /*abre chave para estilizar barra lateral a:hover*/
+    background-color: rgb(36, 36, 94); /*cor de fundo, para ficar mais claro ao passar o cursor*/
+} /*Fecha chave da barra lateral a:hover*/
+
+
+h1 { /*abre chave para estilizar h1*/
+    background-color: rgb(15, 15, 58); /*cor de fundo do h1*/
+    color: #ffffff; /*cor da fonte*/
+    padding: 20px; /*espaçamento interno do texto*/
+    margin: 0; /*sem espaçamento externo*/
+} /*Fecha chave do h1*/
+
+.imagem-container { /*abre chave para estilizar imagem-container*/
+    margin-top: 50px; /*espaço externo acima da imagem*/
+    display: flex; /*container flexivel, que pode ser alinhado*/
+    flex-direction: column; /*direção em coluna*/
+} /*Fecha chave de imagem-container*/
+
+img { /*Abre chave para estilizar imagem*/
+    margin: 10px; /*espaço externo em 10*/
+    width: 50%; /*largura da área do conteúdo em 50%*/
+    max-width: 500px; /*largura máxima que pode atingir*/
+    border-radius: 10px; /*arredondamento das bordas*/
+    box-shadow: 0 4px 10px rgba(24, 24, 24, 0.2); /*sombra da caixa*/
+} /*Fecha chave de imagem*/
+
+.container { /*Abre chave para estilizar container*/
+    background-color: rgb(236, 221, 201); /*cor de fundo*/
+    width: 50%; /*largura da área do conteúdo em 50%*/
+    margin-top: 60px; /*espaço externo acima do conteúdo*/
+    max-width: 500px; /*máximo de largura que pode atingir*/
+    padding: 30px 50px; /*espaço interno 30 por 50*/
+    margin-bottom: 20px; /*espaço na parte inferior de um elemento*/
+} /*Fecha chave de conteiner*/
+
+.botao { /*Estilizar botão*/
+    background-color: rgb(19, 19, 100); /*Cor de fundo*/
+    color: rgb(237, 253, 253); /*Cor do texto*/
+    padding: 10px 20px; /*Espaçamento interno 10 por 20*/
+    border: none; /*Sem a borda do botão*/
+    border-radius: 5px; /*Arredondamento das bordas*/
+    cursor: pointer; /*Cursor apontando ao estar com o mouse em cima do botão*/
+    font-size: 16px; /*Tamanho da fonte*/
+    margin-top: 30px; /*Espaçamento externo acima do botão*/
+    transition: background-color 0.3s ease; /*Ao passar o cursor por cima do botão ocorre uma transição*/
+    text-decoration: none; /*Sem decoração (negrito, itálico)*/
+    display: inline-block; /*elemento renderizado como bloco*/
+    margin-bottom: 20px; /*espaço externo abaixo do botão*/
+    width: fit-content; /*ajuste na largurado elemento para se adaptar com o elemento interno*/
+} /*fecha chave de botão*/
+
+
+.botao:hover { /*transição ao passar cursor por cima do botão*/
+    background-color: rgb(53, 53, 134); /*cor de fundo mais clara*/
+} /*fecha chave de botão:hover*/
+
+.cabecalho { /*abre chave para estilizar o cabeçalho*/
+    background-color: rgb(27, 21, 79); /*cor de fundo do cabeçalho*/
+    color: rgb(255, 255, 255); /*cor do texto*/
+    padding: 15px 20px; /*espaçamento interno 15 por 20*/
+    display: flex; /*container flexivel, que pode ser alinhado*/
+    justify-content: space-between; /*Distribui os elementos igualmente, com espaços apenas entre eles*/
+} /*fecha chave do cabeçalho*/
+
+.logo { /*abre chave para estilizar a logo*/
+    font-size: 1.5em; /*tamanho da fonte*/
+    font-weight: bold; /*texto em negrito*/
+    margin-left: 250px; /*Espaçamento externo para a esquerda*/
+} /*fecha chave da logo*/
+
+.menu-navegacao a { /*eslitização do menu-navegação a*/
+    color: rgb(255, 255, 255); /*cor da fonte*/
+    text-decoration: none; /*sem decoração do texto (negrito,itálico)*/
+    margin-left: 20px; /*espaçamento externo para esquerda*/
+    padding: 8px 12px; /*espaçamento interno 8 por 12*/
+    transition: background-color 0.3s; /*/*Ao passar o cursor por cima do menu-navegação ocorre uma transição*/
+} /*fecha chave menu-navegação a*/
+
+
+.menu-navegacao a:hover {  /*transição ao passar cursor por cima do menu-navegação*/
+    background-color: rgb(60, 39, 129); /*cor um pouco mais clara*/
+    border-radius: 4px; /*arredondamento das bordas*/
+} /*fecha chave menu-navegação a:hover*/
+
+.botao-principal { /*botão principal da conta do aluno*/
+    background-color: rgb(30, 30, 129); /*cor de fundo*/
+    border-radius: 4px; /*arredondamento da borda*/
+    font-weight: bold; /*texto em negrito*/
+} /*fecha chave botao-principal*/
+
+.icone { /*ícone da pessoa*/
+    width: 60px; /*largura da área do conteúdo*/
+    max-width: 60px; /*máximo que pode atingir*/
+} /*fecha chave do ícone*/
+
+.horarios { /*abre chave dos horários da biblioteca*/
+    background-color: bisque; /*cor de fundo*/
+    padding: 10px 20px; /*espaçamento interno 10 por20*/
+    font-size: 20px; /*tamanho da fonte*/
+    margin-top: 30px; /*espaçamento externo dos elementos acima*/
+    display: inline-block; /*elemento renderizado como bloco*/
+} /*fecha chave dos horários da biblioteca*/
+
+.contato { /*informações de contato*/
+    background-color: rgb(15, 15, 58); /*Cor de fundo*/
+    color: rgb(255, 255, 255); /*Cor do texto*/
+    padding: 10px 20px; /*espaçamento interno 10 por 20*/
+    margin-top: 40px; /*espaçamento externo dos elementos acima*/
+} /*fecha chave de contato*/
+
+.livros { /*abre chave dos livros da biblioteca*/
+    margin-top: 50px; /*espaçamento externo dos elementos acima*/
+    display: flex; /*container flexivel, que pode ser alinhado*/
+    flex-direction: column; /*Imagens dos livros em colunas*/
+    margin: 10px; /*espaçamento externo em 10*/
+    width: 50%; /*largura da área do conteúdo*/
+    max-width: 500px; /*máximo de largura que pode atingir*/
+    border-radius: 10px; /*arredondamento das bordas*/
+    box-shadow: 0 4px 10px rgba(24, 24, 24, 0.2); /*sombra leve nas imagens*/
+} /*fecha chave de livros*/

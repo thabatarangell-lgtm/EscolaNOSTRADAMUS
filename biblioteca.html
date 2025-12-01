@@ -1,0 +1,84 @@
+<!DOCTYPE html> <!--identificar um arquivo em html-->
+<html lang="pt-br"> <!--Identificar a linguagem do site (português brasileiro)-->
+<head> <!--Tag da cabeça (Não aparece necessariamente no site)-->
+    <meta charset="UTF-8"> <!--para o computador identificar caracteres como acentos-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Para se adaptar com outros dispositivos-->
+    <link rel="icon" type="image/png" href="logo.png"> <!--para aparecer a logo na aba do site-->
+    <title>Escola Nostradamus</title> <!--Título da aba-->
+    <link rel="stylesheet" href="estilos.css"> <!--Linkar com o arquivo de estilos do css-->
+</head> <!--fechamento da tag-->
+<body> <!--abertura da tag do corpo (onde aparece)-->
+
+    <nav class="sidebar"> <!--Identificar que a barra lateral é uma seção de links de navegação-->
+        <ul> <!--lista não ordenada-->
+            <li> <!--item da lista-->
+                <a href="index.html">Início</a> <!--link para levar até o início do site-->
+            </li> <!--fechamento da tag li-->
+            <li>
+                <a href="avisos.html">Avisos</a> <!--link para levar até a parte de avisos do site-->
+            </li>
+            <li>
+                <a href="eventos.html">Eventos</a> <!--link para levar até a parte de eventos do site-->
+            </li>
+            <li>
+                <a href="aulas.html">Aulas</a> <!--link para levar até a parte das aulas do site-->
+            </li>
+            <li>
+                <a href="boletim.html">Boletim</a> <!--link para levar até a parte do boletim do site -->
+            </li>
+            <li>
+                <a href="calendario.html">Calendário</a> <!--link para levar até a parte do calendário do site-->
+            </li>
+            <li>
+                <a href="matricula.html">Matrículas</a> <!--link para levar até a parte de matrículas do site-->
+            </li>
+            <li>
+                <a href="biblioteca.html">Biblioteca</a> <!--link para levar até a parte da biblioteca digital do site-->
+            </li>
+        </ul> <!--fechamento da tag ul-->
+    </nav> <!--fechamento da tag nav-->
+
+        <header class="cabecalho"> <!--o cabeçalho do site-->
+        <div class="logo">NOSTRADAMUS</div> <!--nome da escola como logo-->
+
+        <nav class="menu-navegacao"> <!--barra de navegação no cabeçalho-->
+            <div class="icone"> <!--classificação da foto como um ícone no cabeçalho-->
+            <img src="https://static.vecteezy.com/system/resources/previews/018/742/616/large_2x/3d-avatar-icon-free-png.png"> <!--foto do ícone no cabeçalho-->
+            </div> <!--fechamento da tag-->
+            <a href="/" class="botão-principal">Elizabeth Webber</a> <!--link do nome cadastrado no site-->
+        </nav> <!--fechamento da tag nav-->
+    </header> <!--fechamento da tag do cabeçalho-->
+
+    <main class="content"> <!--tag que delimita o conteúdo principal do site-->
+
+        <div class="horarios"> <!--Classificação dos horários da biblioteca-->
+        <p> <!--texto (parágrafo) do site-->
+            <strong>Horário de Funcionamento da Biblioteca</strong> <!--Texto em negrito-->
+            <br>Segunda-feira: 8:00 às 17:00<br> <!--continuar em outro parágrafo (br)-->
+            Terça-feira: 8:00 às 17:00<br>
+            Quarta-feira: 8:00 às 17:00<br>
+            Quinta-feira: 10:00 às 18:00<br>
+            Sexta-feira: 7:00 às 17:00
+        </p> <!--fechamento da tag de parágrafo-->
+        </div> <!--fechamento da tag div-->
+
+        <p> <!--texto (parágrafo) do site-->
+            <strong>Algumas opções de Livros disponíveis</strong> <!--Texto em negrito-->
+        </p> <!--fechamento da tag de parágrafo-->
+
+        <div class="livros"> <!--Classificação dos livros da biblioteca-->
+
+        <img src="carmilla.jpeg" alt="Livro Carmilla"> <!--imagem do livro; legenda caso não apareça a imagem;-->
+        <a href="https://www.amazon.com.br/gp/product/B09DRT1ZFC?ie=UTF8&tag=livrariapubli-20" class="botao">Ler</a> <!--Código do botão-->
+
+        <img src="habito.jpg" alt="Livro O Poder do Hábito"> <!--imagem do livro; legenda caso não apareça a imagem;-->
+        <a href="https://www.amazon.com.br/poder-do-h%C3%A1bito-Charles-Duhigg/dp/8539004119/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3MO34R5B1YKFA&dib=eyJ2IjoiMSJ9.51qWF5jJMDNiG3GmrD02JfOvROoWjjVAmwABi8Ew9tdt-Nge3oPnSWZrhsNpvSgwBlxBBH2Z6SrTKTxHL3qyGAxROtsDUl1XI_aJpUQY51HQQrc1OPjEsaBCX_pLbYensbakBKAymmdawNXatF8G7wb005xcsHbb_5UK8l60OtUpBozsQdg_vwNQgY3WILvw64yo0gdMuZWBGeHu4ZgX4P2mvzBv0X6FWbhdUNl3tfg.X7GuZVnjzfN7unqXA5g4Ut_Zlncrrb6jV6fboUtTKww&dib_tag=se&keywords=o+poder+do+habito&qid=1764559874&s=books&sprefix=o+poder+do+hab%2Cstripbooks%2C248&sr=1-1" class="botao">Ler</a> <!--Código do botão-->
+
+        <img src="https://m.media-amazon.com/images/I/71H3o+fqHgL._SY466_.jpg" alt="Livro O meu café esfriou e eu lembrei da gente"> <!--imagem do livro; legenda caso não apareça a imagem;-->
+        <a href="https://www.amazon.com.br/meu-caf%C3%A9-esfriou-lembrei-gente/dp/659812218X/ref=asc_df_659812218X?tag=brbngshpdsk-20&linkCode=df0&hvadid=77447066849393&hvnetw=o&hvqmt=e&hvbmt=be&hvdev=c&hvlocint=&hvlocphy=147650&hvtargid=pla-4581046495193841&psc=1&msclkid=84196ffe951819ac151206d39ea7fcf1" class="botao">Ler</a> <!--Código do botão-->
+        
+        </div> <!--fechamento da tag div-->
+
+    </main> <!--fechamento da tag main-->
+</body> <!--fechamento da tag do corpo-->
+</html> <!--fechamento da tag de html-->
